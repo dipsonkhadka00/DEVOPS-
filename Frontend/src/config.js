@@ -1,8 +1,7 @@
 // Small helpers used by many components, so we do not repeat them everywhere.
 
 // backend address (change it in .env when you deploy)
-export const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8000";
-
+export const API_URL = import.meta.env.VITE_API_URL || "";
 // the token was saved in localStorage at login. Protected APIs need it in the headers.
 export const authHeader = () => {
   return { Authorization: `Bearer ${localStorage.getItem("token")}` };
